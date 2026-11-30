@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "financial-synthetic-data-generator"
+version = "0.1.0"
+description = "Generate fictional bank ledgers for accounting, analytics and BI tests"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = ["openpyxl>=3.1,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+financial-synth = "financial_synthetic_data.__main__:main"
+
+[tool.setuptools]
+packages = ["financial_synthetic_data"]

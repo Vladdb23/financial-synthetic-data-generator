@@ -1,0 +1,11 @@
+Transaction ID;Date;Direction;Category;Amount (EUR)
+SYN-000001;2025-01-13;Receipt;Reimbursement;4.424,18
+SYN-000002;2025-02-22;Receipt;Product sales;982,47
+SYN-000003;2025-02-27;Receipt;Product sales;5.299,04
+SYN-000004;2025-03-13;Receipt;Reimbursement;2.084,97
+SYN-000005;2025-04-25;Payment;Supplies;-4.710,30
+SYN-000006;2025-05-06;Payment;Supplies;-7.956,68
+SYN-000007;2025-05-21;Receipt;Reimbursement;4.431,44
+SYN-000008;2025-10-07;Payment;Utilities;-1.630,33
+SYN-000009;2025-11-24;Receipt;Service income;1.071,76
+SYN-000010;2025-12-13;Receipt;Service income;1.014,15

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.test-deps/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Local configuration and generated exports
+.env
+.env.*
+*.pem
+*.key
+/*.csv
+/*.xlsx
